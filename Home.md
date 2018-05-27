@@ -20,3 +20,7 @@ previous examples:
 * [DevTab](https://codeburst.io/voyage-a-journey-of-code-traveling-through-the-web-70e2330bb00a)
 
 ## Workflow
+* We will use Slack and Discord to communicate. We will have weekly meetings on Thursdays (8pm NR) /9pm (LP) /10pm (B)) -> 7pm UTC
+* We will use Trello to manage tasks
+
+## Minimum Viable Product (MVP)
