@@ -23,4 +23,6 @@ previous examples:
 * We will use Slack and Discord to communicate. We will have weekly meetings on Thursdays (8pm NR) /9pm (LP) /10pm (B)) -> 7pm UTC
 * We will use Trello to manage tasks
 
-## Minimum Viable Product (MVP)
+## Absences
+NatRavenhill will be away 1st - 7th July
+LenPel will be away 7th - 14th July
