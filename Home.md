@@ -24,5 +24,5 @@ previous examples:
 * We will use Trello to manage tasks
 
 ## Absences
-NatRavenhill will be away 1st - 7th July
-LenPel will be away 7th - 14th July
+* NatRavenhill will be away 1st - 7th July
+* LenPel will be away 7th - 14th July
