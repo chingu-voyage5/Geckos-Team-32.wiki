@@ -14,5 +14,4 @@ optionally we could also include
 * Store user preferences and display different widgets based on them. 
 
 We will use the following projects as inspiration:
-* [https://chrome.google.com/webstore/detail/rocket-dashboard/plcedaomjjdiihihamfhangiiknamifc](Rocket Dashboard)
-* 
+* [Rocket Dashboard](https://chrome.google.com/webstore/detail/rocket-dashboard/plcedaomjjdiihihamfhangiiknamifc)
