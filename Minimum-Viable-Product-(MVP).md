@@ -3,6 +3,7 @@ We will create a chrome extension that displays a custom page when the user open
 * search Google from the custom page
 * see a photo background
 * read and edit notes
+* translate text using Google Translate
 
 optionally we could also include
 * display recipes
